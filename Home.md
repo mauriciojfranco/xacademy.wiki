@@ -1,6 +1,6 @@
 Welcome to the xacademy wiki! 
 
-[Archivos registro sprint 0](https://github.com/mauriciojfranco/xacademy/tree/develop/Documentacion/Registro%20de%20ceremonias%20grupo%20Sixteam)
+[Archivos registro ceremonias sprint 0](https://github.com/mauriciojfranco/xacademy/tree/develop/Documentacion/Registro%20de%20ceremonias%20grupo%20Sixteam)
 
 *17 de julio de 2023 se realizo primer sprint planning para debatir el proyecto a realizar. 
  
